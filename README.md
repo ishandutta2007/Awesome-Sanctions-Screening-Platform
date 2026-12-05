@@ -72,6 +72,7 @@ Key technical capabilities tracked in this ecosystem include:
 | [AMLBot](https://amlbot.com/) | AML/KYT screening platform focused particularly on crypto and blockchain addresses, transaction risk and sanctions-related compliance. | $15/month for Starter Package (includes 35 checks) or $0.40/check | 5 free check credits upon account registration | ~$3M ARR / $20M Valuation |
 | [NameScan](https://namescan.io/) | Online AML screening service focused on sanctions, PEP and watchlist screening. | $15 for 50-credit Starter Pack (~$0.30/check) or $0.10/check for volume packages | 5 free check credits upon account registration | ~$2M ARR / $12M Valuation |
 | [AML Partners](https://amlpartners.com/) | AML compliance technology covering screening, transaction monitoring, case management and financial-crime workflows. | $1,200/month ($14,400/year minimum annual contract) | 14-day interactive demo trial upon request | ~$2M ARR / $10M Valuation |
+| [Am I Compliant](https://am-i-compliant.eu/en) | Sanctions and PEP screening for small companies without a compliance team: screens names or uploaded invoices against 22 official sanctions lists (EU, UN, UK, Swiss SECO, OFAC SDN and others), with a dated PDF record per check; also available in ChatGPT and Claude via MCP. | €29/month (~$32/month) for Basic Plan (50 checks/month) | 30 free checks | Early-stage (not disclosed) |
 
 ---
 
