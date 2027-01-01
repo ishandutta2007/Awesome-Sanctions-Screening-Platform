@@ -72,6 +72,7 @@ Key technical capabilities tracked in this ecosystem include:
 | [AMLBot](https://amlbot.com/) | AML/KYT screening platform focused particularly on crypto and blockchain addresses, transaction risk and sanctions-related compliance. | $15/month for Starter Package (includes 35 checks) or $0.40/check | 5 free check credits upon account registration | ~$3M ARR / $20M Valuation |
 | [NameScan](https://namescan.io/) | Online AML screening service focused on sanctions, PEP and watchlist screening. | $15 for 50-credit Starter Pack (~$0.30/check) or $0.10/check for volume packages | 5 free check credits upon account registration | ~$2M ARR / $12M Valuation |
 | [AML Partners](https://amlpartners.com/) | AML compliance technology covering screening, transaction monitoring, case management and financial-crime workflows. | $1,200/month ($14,400/year minimum annual contract) | 14-day interactive demo trial upon request | ~$2M ARR / $10M Valuation |
+| [secuveri](https://secuveri.com) | Swiss identity and age verification API that bundles sanctions/PEP screening with ID document checks (NFC chip reading), selfie liveness and face match, morph and deepfake detection and proof of address; EU hosting (Vienna). | CHF 0.89 per ID check; CHF 1.19 per KYC + AML check incl. sanctions/PEP screening (pay per use) | 50 free verifications every month, free sandbox, CHF 50 live credit on approval | Early stage (Swiss GmbH, founded 2026) |
 
 ---
 
